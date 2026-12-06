@@ -1,5 +1,5 @@
 // The ending screen: the tower seen from the sea, the lamp lit, its beam sweeping across the dark water.
-import { INK, inkShape, inkLine, inkEllipse, rectPts, ellipsePts, vGrad, radial } from './ink.js';
+import { INK, inkShape, inkLine, inkEllipse, rectPts, vGrad, radial } from './ink.js';
 import { makeRng } from './prng.js';
 
 const LAMP = { x: 430, y: 178 };
